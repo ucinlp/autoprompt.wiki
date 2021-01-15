@@ -27,6 +27,6 @@ Sections are contained between `---` and `...`.
 - The `--tmp` flag will remove the model weights after training. This will save a lot of disk space if you are launching a lot of training jobs.
 - The `--quiet` flag will mute tqdm. This makes stderr logs much cleaner.
 - Filenames and stderr logs can be processed into an easy format to paste into Google Sheets with the `scripts/print_results.py` script, e.g.:
-    ```c
+    ```{bash}c
     for f in results/superglue_finetune/*.stderr; do python scripts/prints_results.py $f; done
     ```
