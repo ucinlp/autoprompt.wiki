@@ -1,0 +1,1 @@
+This wiki provides details on the AutoPrompt codebase.
