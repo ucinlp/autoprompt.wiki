@@ -25,4 +25,5 @@ Sections are contained between `---` and `...`.
 # Other Useful Knowledge
 - Tensorboard logs will be saved to the checkpoint directory.
 - The `--tmp` flag will remove the model weights after training. This will save a lot of disk space if you are launching a lot of training jobs.
+- The `--quiet` flag will mute tqdm. This makes stderr logs much cleaner.
 - Filenames and stderr logs can be processed into an easy format to paste into Google Sheets with the `scripts/print_results.py` script.
