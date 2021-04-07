@@ -1,3 +1,18 @@
+## Setup
+
+To start, check out the cross validation branch:
+```
+git checkout cross-val
+```
+
+Next configure your python environment. General guidelines for setting it up are provided in the README, but in brief you should be able to run:
+```
+conda create -n autoprompt -y python=3.7 && conda activate autoprompt
+conda install pytorch cudatoolkit=10.2 -c pytorch
+pip install -e .
+```
+There might be some version mismatches with the adapter-transformers dependencies, but as far as I've been able to test they shouldn't affect anything.
+
 ## Cross-Validation Overview
 
 Cross-validation is performed using the script located at: `scripts/crossval.py`.
